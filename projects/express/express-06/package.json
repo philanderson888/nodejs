@@ -11,6 +11,6 @@
   "license": "ISC",
   "description": "hello world node express app",
   "dependencies": {
-    "express": "^4.21.1"
+    "express": "^4.22.3"
   }
 }
